@@ -4,7 +4,8 @@
  * Plugin Name:     Mai Display Taxonomy
  * Plugin URI:      https://bizbudding.com/mai-theme/plugins/mai-display-taxonomy/
  * Description:     Creates a private "Display" taxonomy for use with Mai Post Grid block.
- * Version:         1.3.3
+ * Version:         1.3.4
+ * Requires PHP:    8.1
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -14,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Display_Taxonomy Class.
@@ -92,7 +93,7 @@ final class Mai_Display_Taxonomy {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_DISPLAY_TAXONOMY_VERSION' ) ) {
-			define( 'MAI_DISPLAY_TAXONOMY_VERSION', '1.3.3' );
+			define( 'MAI_DISPLAY_TAXONOMY_VERSION', '1.3.4' );
 		}
 
 		// Plugin Folder Path.
@@ -164,7 +165,7 @@ final class Mai_Display_Taxonomy {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 
