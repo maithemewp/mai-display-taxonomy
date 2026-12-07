@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.4 (12/6/26)
+* Changed: The Settings link now comes before Deactivate on the Plugins screen.
+* Changed: Requires PHP 8.1 or newer.
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 1.3.3 (12/5/24)
 * Changed: Updated the updater.
 
