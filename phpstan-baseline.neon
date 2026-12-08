@@ -1,0 +1,25 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Parameter \#3 \$callback of function add_settings_section expects callable\(\)\: mixed, '''' given\.$#'
+			identifier: argument.type
+			count: 1
+			path: includes/settings.php
+
+		-
+			message: '#^Constant MAI_DISPLAY_TAXONOMY_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-display-taxonomy.php
+
+		-
+			message: '#^Parameter \#3 \$args of function register_taxonomy expects array\{labels\?\: array\<string\>, description\?\: string, public\?\: bool, publicly_queryable\?\: bool, hierarchical\?\: bool, show_ui\?\: bool, show_in_menu\?\: bool, show_in_nav_menus\?\: bool, \.\.\.\}, array\{exclude_from_search\: true, has_archive\: false, hierarchical\: true, labels\: array\{name\: string, singular_name\: string, search_items\: string, popular_items\: string, all_items\: string, edit_item\: string, update_item\: string, add_new_item\: string, \.\.\.\}, public\: false, rewrite\: false, show_admin_column\: false, show_in_menu\: true, \.\.\.\} given\.$#'
+			identifier: argument.type
+			count: 1
+			path: mai-display-taxonomy.php
+
+		-
+			message: '#^Static property Mai_Display_Taxonomy\:\:\$instance \(Mai_Display_Taxonomy\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-display-taxonomy.php
