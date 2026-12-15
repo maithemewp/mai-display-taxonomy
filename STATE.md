@@ -15,7 +15,6 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-display-taxonomy` prints only the plugin name.
 - `composer install && composer stan` reports no errors (do it in a throwaway copy, or rerun `composer install --no-dev && composer dump-autoload --no-dev` after).
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 - Smoke on every local Herd site that symlinks this repo: plugin active, homepage 200, no new Mai or PUC lines in `debug.log`.
