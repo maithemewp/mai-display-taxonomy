@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.5 (TBD)
+* Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 1.3.4 (12/6/26)
 * Changed: The Settings link now comes before Deactivate on the Plugins screen.
 * Changed: Requires PHP 8.1 or newer.
